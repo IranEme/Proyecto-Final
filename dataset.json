@@ -1,0 +1,112 @@
+{
+  "intenciones": [
+    {
+      "tag": "saludo",
+      "patrones": [
+        "hola", 
+        "buenos dias", 
+        "buenas tardes", 
+        "que tal", 
+        "buenas noches",
+        "hey",
+        "buenas",
+        "alo",
+        "buen dia",
+        "hola buenas",
+        "hola que tal",
+        "que onda",
+        "disculpa buenas tardes",
+        "hola me escuchan",
+        "buenas buenas",
+        "saludos",
+        "buen dia tendran servicio"
+      ],
+      "respuestas": [
+        "¡Hola! Bienvenido a nuestra pizzería. ¿Qué te gustaría ordenar hoy?",
+        "¡Buenas! Gracias por llamar a la pizzería. ¿Cuál es tu pedido?",
+        "Hola, gracias por comunicarte. ¿Qué te preparamos?",
+        "¡Qué tal! Bienvenido, ¿qué pizza vas a querer?"
+      ]
+    },
+    {
+      "tag": "ordenar",
+      "patrones": [
+        "quiero ordenar",
+        "me das una pizza",
+        "quiero pedir",
+        "para pedir",
+        "me gustaria encargar",
+        "mandame",
+        "me mandas",
+        "quisiera hacer un pedido",
+        "voy a querer",
+        "anotame",
+        "quiero comprar",
+        "me preparas",
+        "llevame",
+        "necesito pedir",
+        "quiero encargar",
+        "me traes",
+        "podria pedir",
+        "me tomas una orden",
+        "quiero unas pizzas",
+        "me das de comer",
+        "para ordenar por favor",
+        "quiero hacer un encargo",
+        "traeme una pizza",
+        "quisiera ordenar comida",
+        "me pasas una",
+        "quiero una de pepperoni",
+        "me mandas dos hawaianas",
+        "voy a querer una de queso",
+        "anotame tres refrescos y una pizza",
+        "me preparas una de queso",
+        "me pasas una de pepperoni",
+        "mandame dos hawaianas",
+        "una de pepperoni y un agua",
+        "dos de queso por favor",
+        "serian tres de pepperoni",
+        "me vas a dar una hawaiana",
+        "me das una pizza de pepperoni y dos refrescos",
+        "quiero encargar dos de queso",
+        "voy a llevar una de pepperoni",
+        "me puedes mandar una hawaiana",
+        "quisiera tres pizzas de queso y un agua"
+      ],
+      "respuestas": [
+        "procesando_orden"
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patrones": [
+        "adios", 
+        "gracias", 
+        "nos vemos", 
+        "bye", 
+        "hasta luego",
+        "eso es todo",
+        "seria todo",
+        "muchas gracias",
+        "nada mas",
+        "con eso",
+        "ya es todo",
+        "hasta pronto",
+        "te lo agradezco",
+        "es todo gracias",
+        "ya no quiero nada mas",
+        "asi esta bien",
+        "sale bye",
+        "listo gracias",
+        "con eso esta bien",
+        "bay"
+      ],
+      "respuestas": [
+        "¡Gracias por tu preferencia! Tu pedido estará listo pronto. Hasta luego.",
+        "Perfecto, gracias por comunicarte. ¡Adiós!",
+        "Anotado. Muchas gracias por tu compra, nos vemos.",
+        "Excelente, gracias por tu preferencia. ¡Buen día!"
+      ]
+    }
+  ]
+}
