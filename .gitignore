@@ -3,3 +3,18 @@ __pycache__/
 *.wav
 *.mp3
 *.docx
+.vscode/settings.json
+/ensayos_voz/
+
+# Base de datos local y archivos auxiliares de SQLite
+/pizzeria.db
+/pizzeria.db-journal
+/pizzeria.db-shm
+/pizzeria.db-wal
+
+# Entornos locales y configuración privada
+.venv/
+venv/
+.env
+.env.*
+!.env.example

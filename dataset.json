@@ -1,13 +1,14 @@
 {
+  "descripcion": "Un solo dataset para intenciones, entidades BIO y contexto. Entrenamiento supervisado propio; revisar las etiquetas antes de entregar resultados académicos.",
   "intenciones": [
     {
       "tag": "saludo",
       "patrones": [
-        "hola", 
-        "buenos dias", 
-        "buenas tardes", 
-        "que tal", 
+        "hola",
+        "buenos dias",
+        "buenas tardes",
         "buenas noches",
+        "que tal",
         "hey",
         "buenas",
         "alo",
@@ -15,16 +16,21 @@
         "hola buenas",
         "hola que tal",
         "que onda",
-        "disculpa buenas tardes",
         "hola me escuchan",
         "buenas buenas",
         "saludos",
-        "buen dia tendran servicio"
+        "buen dia tienen servicio",
+        "hola buenas tardes",
+        "bueno hola",
+        "bueno buenas tardes",
+        "qué tal buenas noches",
+        "buenas me oye",
+        "qué tal cómo están",
+        "hola pizzería"
       ],
       "respuestas": [
-        "¡Hola! Bienvenido a nuestra pizzería. ¿Qué te gustaría ordenar hoy?",
-        "¡Buenas! Gracias por llamar a la pizzería. ¿Cuál es tu pedido?",
-        "Hola, gracias por comunicarte. ¿Qué te preparamos?",
+        "¡Hola! Bienvenido a la pizzería. ¿Qué te gustaría ordenar hoy?",
+        "¡Buenas! Gracias por llamar. ¿Qué te preparamos?",
         "¡Qué tal! Bienvenido, ¿qué pizza vas a querer?"
       ]
     },
@@ -36,77 +42,3849 @@
         "quiero pedir",
         "para pedir",
         "me gustaria encargar",
-        "mandame",
-        "me mandas",
-        "quisiera hacer un pedido",
-        "voy a querer",
-        "anotame",
-        "quiero comprar",
-        "me preparas",
-        "llevame",
-        "necesito pedir",
-        "quiero encargar",
-        "me traes",
-        "podria pedir",
-        "me tomas una orden",
-        "quiero unas pizzas",
-        "me das de comer",
-        "para ordenar por favor",
-        "quiero hacer un encargo",
-        "traeme una pizza",
-        "quisiera ordenar comida",
-        "me pasas una",
-        "quiero una de pepperoni",
+        "mandame una de pepperoni",
         "me mandas dos hawaianas",
+        "quisiera hacer un pedido",
         "voy a querer una de queso",
-        "anotame tres refrescos y una pizza",
-        "me preparas una de queso",
-        "me pasas una de pepperoni",
-        "mandame dos hawaianas",
-        "una de pepperoni y un agua",
+        "anotame una mexicana",
+        "quiero comprar",
+        "me preparas una de carnes",
+        "necesito pedir",
+        "agregame dos refrescos",
+        "ponme una coca",
+        "tambien quiero un agua",
+        "dame tres de pepperoni",
+        "una hawaiana y dos cocas",
         "dos de queso por favor",
         "serian tres de pepperoni",
         "me vas a dar una hawaiana",
-        "me das una pizza de pepperoni y dos refrescos",
-        "quiero encargar dos de queso",
-        "voy a llevar una de pepperoni",
-        "me puedes mandar una hawaiana",
-        "quisiera tres pizzas de queso y un agua"
+        "traeme una pizza",
+        "quiero 2 pizzas de pepperoni",
+        "dame 1 mexicana y 2 sodas",
+        "agrega una de queso",
+        "anade un refresco",
+        "sumale otra de pepperoni",
+        "voy a llevar una de carnes",
+        "me pasas una de pepperoni",
+        "quiero unas pizzas",
+        "una pepperoni y una coca",
+        "otra de hawaiana",
+        "si agregame una coca",
+        "sí, un refresco",
+        "sí, una coca",
+        "sí, agrégame un refresco",
+        "quiero una coca",
+        "quiero pepperoni",
+        "quiero dos de pepperoni",
+        "una de pepperoni",
+        "me da dos pizzas de queso",
+        "voy a encargar una coca y una hawaiana",
+        "écheme una de carnes",
+        "para llevar serían dos refrescos",
+        "anote las dos por favor",
+        "sí agrégalas por favor",
+        "sí ponme esas dos",
+        "quisiera llevarme dos",
+        "me llevo la de queso",
+        "me pone una pizza de pepperoni porfa",
+        "de pepperoni dos por favor",
+        "de queso deme tres",
+        "a mí apúnteme una mexicana",
+        "una de carnes y de tomar agua",
+        "me late la hawaiana deme una",
+        "agrégueme una pizza al pedido",
+        "voy a pedir dos pizzas para recoger",
+        "dos de queso y para tomar una soda",
+        "me das dos hawaianas y una coca por favor",
+        "una Sprite para acompañar"
       ],
       "respuestas": [
         "procesando_orden"
       ]
     },
     {
+      "tag": "consultar_menu",
+      "patrones": [
+        "que pizzas tienen",
+        "cual es el menu",
+        "que sabores manejan",
+        "que venden",
+        "cuanto cuesta la de pepperoni",
+        "precio de la hawaiana",
+        "que bebidas tienen",
+        "tienen refrescos",
+        "cuanto vale una pizza",
+        "cuales son los precios",
+        "me dices el menu",
+        "que sabores de pizza hay",
+        "cuanto sale la mexicana",
+        "tienen coca cola",
+        "que hay de tomar",
+        "dime las opciones",
+        "cuales pizzas preparan",
+        "que manejan",
+        "cuanto cuesta la hawaiana",
+        "a como sale la mexicana",
+        "me dices el precio de la coca",
+        "cuánto cuestan dos de pepperoni",
+        "en cuánto me salen tres hawaianas",
+        "a cómo están las pizzas de queso",
+        "en cuánto salen las dos",
+        "cuál es el precio de una coca",
+        "sólo quiero saber el precio de dos mexicanas",
+        "me dice cuánto cuestan dos pizzas de carnes",
+        "qué precio tienen las de queso",
+        "cuánto me cobrarías por tres aguas",
+        "cuántos pesos cuesta pedir dos pizzas",
+        "cuánto valen las cocas",
+        "cuánto sería por una de pepperoni y una soda",
+        "cuesta lo mismo la hawaiana que la de queso",
+        "me puedes cotizar una pizza de carnes",
+        "nomás ando viendo qué refrescos venden",
+        "qué opciones hay para tomar",
+        "qué pizzas me ofrecen",
+        "de cuáles tienen",
+        "cuáles sodas manejan",
+        "a cuánto dan la pizza de pepperoni",
+        "qué vale el agua",
+        "si pidiera dos cuánto pagaría",
+        "menú",
+        "el menú por favor",
+        "dime el menú completo",
+        "quiero escuchar el menú",
+        "me pasas la carta",
+        "me lees la carta completa",
+        "qué incluye el menú",
+        "qué tienen en el menú",
+        "me puedes contar qué hay en la carta",
+        "dime todo lo que venden",
+        "qué tienen hoy para ordenar",
+        "qué opciones tengo para pedir",
+        "qué puedo beber",
+        "qué tienen para beber"
+      ],
+      "respuestas": [
+        "mostrar_menu"
+      ]
+    },
+    {
+      "tag": "ver_pedido",
+      "patrones": [
+        "que llevo pedido",
+        "cuanto es hasta ahorita",
+        "como va mi cuenta",
+        "repiteme mi orden",
+        "cuanto llevo",
+        "que pedi",
+        "cual es mi total",
+        "me puedes leer mi pedido",
+        "cuanto seria hasta ahora",
+        "revisa mi carrito",
+        "que tengo anotado",
+        "dime cuanto voy a pagar",
+        "resumen de mi pedido",
+        "cuánto debo por lo que ya pedí",
+        "qué me has anotado",
+        "me lee mi cuenta",
+        "qué tengo en el pedido hasta ahora",
+        "me recuerda mi pedido",
+        "qué quedó apuntado",
+        "en cuánto va mi cuenta",
+        "cuánto sale lo que llevo",
+        "cuál es el total de lo mío",
+        "cómo quedó mi orden"
+      ],
+      "respuestas": [
+        "mostrar_pedido"
+      ]
+    },
+    {
+      "tag": "quitar_articulo",
+      "patrones": [
+        "quitame una coca",
+        "quitame una coca por favor",
+        "quita la de pepperoni",
+        "quita una pizza por favor",
+        "elimina una pizza",
+        "elimina un refresco",
+        "borra un refresco",
+        "borra una de queso",
+        "sacame la hawaiana",
+        "mejor sin refresco",
+        "quitar una de queso",
+        "resta una soda",
+        "ya no quiero la mexicana",
+        "ya no quiero la coca",
+        "me puedes quitar un agua",
+        "quita 1 pepperoni",
+        "borrame la coca",
+        "no quiero una de pepperoni",
+        "no quiero pepperoni",
+        "no me pongas una hawaiana",
+        "cancela la coca",
+        "quita el agua",
+        "no agregues refresco",
+        "quiero quitar una pizza de pepperoni",
+        "quiero quitar una de queso",
+        "sí, quítame el refresco",
+        "quiero quitar la coca",
+        "ya no me pongas la de pepperoni",
+        "quítala del pedido",
+        "de las dos quítame una",
+        "me puede descontar una hawaiana",
+        "retire la de queso",
+        "sáqueme los refrescos de la cuenta",
+        "sólo quiero quitar la bebida",
+        "bórrame nada más la de carnes",
+        "elimine esta pizza",
+        "no me incluya la coca",
+        "quita una de las dos pizzas",
+        "quiero quitar algo",
+        "quiero sacar un producto",
+        "cancele solamente la coca"
+      ],
+      "respuestas": [
+        "quitar_item"
+      ]
+    },
+    {
+      "tag": "cancelar",
+      "patrones": [
+        "cancela todo",
+        "cancelar pedido",
+        "borra toda la orden",
+        "ya no quiero nada",
+        "cancela mi pedido",
+        "olvidalo cancela todo",
+        "mejor no pido nada",
+        "anula la orden",
+        "quiero cancelar",
+        "empezar de cero",
+        "limpia todo el pedido",
+        "quiero cancelar mi pedido completo",
+        "mejor cancela todo por favor",
+        "no voy a llevar nada",
+        "ya no quiero el pedido",
+        "déjalo así cancelo todo",
+        "borre todo lo que pedí",
+        "se me atravesó algo cancéleme la orden",
+        "que siempre no olvídelo todo",
+        "cancélalo completo",
+        "ya no va a ser nada",
+        "no quiero ninguna de las cosas",
+        "cancele mi orden por favor",
+        "descarta todo mi pedido",
+        "quiero anular el pedido"
+      ],
+      "respuestas": [
+        "cancelar_orden"
+      ]
+    },
+    {
+      "tag": "confirmar",
+      "patrones": [
+        "si",
+        "si por favor",
+        "claro",
+        "correcto",
+        "asi es",
+        "exacto",
+        "confirmo",
+        "confirmar",
+        "adelante",
+        "esta bien",
+        "perfecto si",
+        "dale",
+        "por supuesto",
+        "si esta correcto",
+        "si mandalo",
+        "afirmativo",
+        "simon",
+        "sale si",
+        "si confirmo",
+        "si lo confirmo",
+        "sí, confirmo la orden",
+        "sí, confirmo el pedido",
+        "sí confirmo mi pedido",
+        "confirmo mi orden",
+        "sí confirmo mi orden",
+        "confirmo el pedido",
+        "sí así está correcto"
+      ],
+      "respuestas": [
+        "confirmado"
+      ]
+    },
+    {
+      "tag": "negar",
+      "patrones": [
+        "no",
+        "no gracias",
+        "nop",
+        "nel",
+        "negativo",
+        "mejor no",
+        "no por ahora",
+        "no quiero mas",
+        "asi no",
+        "no esta mal",
+        "no ya no",
+        "no necesito nada mas",
+        "no gracias asi",
+        "no ya no quiero nada mas",
+        "no confirmo",
+        "no dije sí confirmo",
+        "no autoricé que lo guardes",
+        "todavía no confirmo",
+        "sí pero falta algo",
+        "no está correcto",
+        "aún no lo confirmes",
+        "todavía no",
+        "no lo guardes",
+        "espérame tantito"
+      ],
+      "respuestas": [
+        "negado"
+      ]
+    },
+    {
       "tag": "despedida",
       "patrones": [
-        "adios", 
-        "gracias", 
-        "nos vemos", 
-        "bye", 
+        "adios",
+        "bye",
         "hasta luego",
+        "nos vemos",
         "eso es todo",
         "seria todo",
-        "muchas gracias",
+        "ya es todo",
         "nada mas",
         "con eso",
-        "ya es todo",
+        "con eso esta bien",
+        "muchas gracias",
+        "listo gracias",
+        "sale bye",
         "hasta pronto",
         "te lo agradezco",
         "es todo gracias",
-        "ya no quiero nada mas",
-        "asi esta bien",
-        "sale bye",
-        "listo gracias",
-        "con eso esta bien",
-        "bay"
+        "asi esta bien gracias",
+        "terminamos",
+        "no ya seria todo",
+        "no ya seria todo gracias",
+        "ya quedó gracias",
+        "sería todo para mí",
+        "eso es todo por hoy",
+        "con eso tengo gracias",
+        "ya con eso termino"
       ],
       "respuestas": [
-        "¡Gracias por tu preferencia! Tu pedido estará listo pronto. Hasta luego.",
-        "Perfecto, gracias por comunicarte. ¡Adiós!",
-        "Anotado. Muchas gracias por tu compra, nos vemos.",
-        "Excelente, gracias por tu preferencia. ¡Buen día!"
+        "¡Gracias por tu preferencia! Hasta luego.",
+        "Perfecto, gracias por llamar. ¡Buen día!"
       ]
+    },
+    {
+      "tag": "rectificar_cantidad",
+      "patrones": [
+        "Déjame el total en cuatro hawaianas",
+        "Déjalo en solo dos de queso",
+        "Déjala en una de carnes",
+        "Mejor que sean dos pizzas mexicanas",
+        "Cambia la cantidad a dos de pepperoni",
+        "Deja nada más tres de queso",
+        "La cantidad final de hawaiana debe ser dos",
+        "Pon el total de aguas en dos",
+        "Que sean tres de queso en total",
+        "Me quedo con solo dos hawaiianas",
+        "Reemplaza la cantidad de agua por cuatro",
+        "Mejor dos de pepperoni en total"
+      ],
+      "respuestas": []
+    },
+    {
+      "tag": "repetir",
+      "patrones": [
+        "Repíteme la pregunta",
+        "¿Me puedes repetir eso?",
+        "Dímelo de nuevo",
+        "No te escuché bien",
+        "Se cortó la señal, repite por favor",
+        "No alcancé a oírte",
+        "Perdón, ¿qué dijiste?",
+        "Se está yendo la señal y no te entiendo",
+        "No entendí lo que dijiste",
+        "¿Podrías decir otra vez lo anterior?",
+        "Tu voz se cortó un momento",
+        "Repite lo último",
+        "Háblame otra vez, no oigo",
+        "Se oye entrecortado, ¿me lo repites?"
+      ],
+      "respuestas": []
+    },
+    {
+      "tag": "fuera_de_alcance",
+      "patrones": [
+        "Quiero reservar una mesa",
+        "¿Puedo apartar una mesa para cinco?",
+        "Necesito una reservación",
+        "¿Aceptan reservas hoy?",
+        "Me gustaría reservar para ocho",
+        "Haz una reservación para seis",
+        "¿Puedo rentar su salón para una fiesta?",
+        "Llamo para pedir trabajo",
+        "Quiero hablar de una vacante",
+        "¿Se puede reservar el restaurante?",
+        "Ocupo una reservación para mañana",
+        "Una mesa para siete personas por favor"
+      ],
+      "respuestas": []
+    }
+  ],
+  "ejemplos_entidades": [
+    {
+      "anotado": "Quiero [dos|CANTIDAD] de [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Me das [una|CANTIDAD] [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Ponme [tres|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "Dame [1|CANTIDAD] de [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Voy a llevar [dos|CANTIDAD] [mexicanas|PRODUCTO]"
+    },
+    {
+      "anotado": "Serian [cuatro|CANTIDAD] de [carnes|PRODUCTO]"
+    },
+    {
+      "anotado": "Anotame [una|CANTIDAD] [pepperoni|PRODUCTO] por favor"
+    },
+    {
+      "anotado": "Una [hawaiana|PRODUCTO] y [dos|CANTIDAD] [cocas|PRODUCTO]"
+    },
+    {
+      "anotado": "Quisiera [3|CANTIDAD] pizzas de [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Necesito [una|CANTIDAD] pizza de [mexicana|PRODUCTO]"
+    },
+    {
+      "anotado": "Me puedes mandar [2|CANTIDAD] [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "Para mi [una|CANTIDAD] [peperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Me prepara [cinco|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [1|CANTIDAD] [soda|PRODUCTO]"
+    },
+    {
+      "anotado": "Voy a querer [dos|CANTIDAD] pizzas de [carnes frias|PRODUCTO]"
+    },
+    {
+      "anotado": "Ponle [una|CANTIDAD] [coca|PRODUCTO] tambien"
+    },
+    {
+      "anotado": "Agregame [2|CANTIDAD] [pepsi|PRODUCTO]"
+    },
+    {
+      "anotado": "Una de [queso|PRODUCTO] sin nada mas"
+    },
+    {
+      "anotado": "Por favor [dos|CANTIDAD] [hawaianas|PRODUCTO]"
+    },
+    {
+      "anotado": "Me llevo [un|CANTIDAD] [refresco|PRODUCTO]"
+    },
+    {
+      "anotado": "Me das [una|CANTIDAD] [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "Me regalas [tres|CANTIDAD] [mexicanas|PRODUCTO]"
+    },
+    {
+      "anotado": "Anade [un|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Me falta [una|CANTIDAD] [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero otras [dos|CANTIDAD] [pepperonis|PRODUCTO]"
+    },
+    {
+      "anotado": "Serian [tres|CANTIDAD] [sodas|PRODUCTO]"
+    },
+    {
+      "anotado": "Voy por [una|CANTIDAD] de [carne|PRODUCTO]"
+    },
+    {
+      "anotado": "Me anotas [dos|CANTIDAD] [quesos|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [una|CANTIDAD] pizza [margarita|PRODUCTO]"
+    },
+    {
+      "anotado": "Mandame [una|CANTIDAD] [hawayana|PRODUCTO]"
+    },
+    {
+      "anotado": "Quisiera [dos|CANTIDAD] [aguas|PRODUCTO] frias"
+    },
+    {
+      "anotado": "Podrias agregar [un|CANTIDAD] [refresco|PRODUCTO]"
+    },
+    {
+      "anotado": "Agrega [un|CANTIDAD] [cocacola|PRODUCTO]"
+    },
+    {
+      "anotado": "Me das [un|CANTIDAD] [pepsi|PRODUCTO]"
+    },
+    {
+      "anotado": "Se me antojan [tres|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Dejame [una|CANTIDAD] de [mexicana|PRODUCTO]"
+    },
+    {
+      "anotado": "Pedire [dos|CANTIDAD] [hawaianas|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [una|CANTIDAD] [carnes|PRODUCTO]"
+    },
+    {
+      "anotado": "Para recoger [una|CANTIDAD] [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Si quiero [una|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [dos|CANTIDAD] de [pepperoni|PRODUCTO] y [una|CANTIDAD] [coca|PRODUCTO]"
+    },
+    {
+      "anotado": "Ponme [una|CANTIDAD] [hawaiana|PRODUCTO] y [un|CANTIDAD] [refresco|PRODUCTO]"
+    },
+    {
+      "anotado": "Dame [3|CANTIDAD] [aguas|PRODUCTO] y [2|CANTIDAD] [cocas|PRODUCTO]"
+    },
+    {
+      "anotado": "Serian [dos|CANTIDAD] [mexicanas|PRODUCTO] y [una|CANTIDAD] [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "[Una|CANTIDAD] [pepperoni|PRODUCTO] y [dos|CANTIDAD] de [carnes|PRODUCTO]"
+    },
+    {
+      "anotado": "Mandame [un|CANTIDAD] [refresco|PRODUCTO] mas [una|CANTIDAD] [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Agrega [dos|CANTIDAD] [sodas|PRODUCTO] y [dos|CANTIDAD] [pepperonis|PRODUCTO]"
+    },
+    {
+      "anotado": "Quisiera [una|CANTIDAD] [mexicana|PRODUCTO] y [tres|CANTIDAD] [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "Pon [un|CANTIDAD] [pepsi|PRODUCTO] y [una|CANTIDAD] [margarita|PRODUCTO]"
+    },
+    {
+      "anotado": "Se puede [una|CANTIDAD] [carnes frias|PRODUCTO] y [un|CANTIDAD] [refresco|PRODUCTO]"
+    },
+    {
+      "anotado": "Me anotas [dos|CANTIDAD] de [queso|PRODUCTO] y [una|CANTIDAD] de [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Para la familia [dos|CANTIDAD] [hawaianas|PRODUCTO] y [cuatro|CANTIDAD] [cocas|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [1|CANTIDAD] [mexicana|PRODUCTO] con [2|CANTIDAD] [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "Una [peperoni|PRODUCTO] y [1|CANTIDAD] [soda|PRODUCTO]"
+    },
+    {
+      "anotado": "[Dos|CANTIDAD] [quesos|PRODUCTO] mas [tres|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "Me gustaria [una|CANTIDAD] [hawaiana|PRODUCTO] y [dos|CANTIDAD] [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "Tambien quiero [una|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Una mas de [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Ponme [coca|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [refresco|PRODUCTO] nada mas"
+    },
+    {
+      "anotado": "Agregame [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "Dame [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Y una de [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Otra [mexicana|PRODUCTO]"
+    },
+    {
+      "anotado": "Anotame [carnes|PRODUCTO]"
+    },
+    {
+      "anotado": "Me llevo [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [dos|CANTIDAD] de [pepperoni|PRODUCTO] y luego otras [tres|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Una [coca|PRODUCTO] y otra [coca|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [dos|CANTIDAD] pizzas [hawaianas|PRODUCTO] con [3|CANTIDAD] [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "Agregale [un|CANTIDAD] [refresco|PRODUCTO] por favor"
+    },
+    {
+      "anotado": "Quita [una|CANTIDAD] [coca|PRODUCTO]"
+    },
+    {
+      "anotado": "Ya no quiero la [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Elimina [dos|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "Quitame [una|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Mejor sin [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "No me pongas [soda|PRODUCTO]"
+    },
+    {
+      "anotado": "Borra [una|CANTIDAD] [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Resta [un|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Cambia la [mexicana|PRODUCTO] por [una|CANTIDAD] [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero sustituir la [queso|PRODUCTO] por [carnes|PRODUCTO]"
+    },
+    {
+      "anotado": "No quiero [dos|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "No quiero [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [dos|CANTIDAD] [aguas|PRODUCTO] sin [refresco|PRODUCTO]"
+    },
+    {
+      "anotado": "[Dos|CANTIDAD] [refrescos|PRODUCTO] pero nada de [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "Cuanto cuesta la [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Precio de [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Tienen [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "Cuanto vale la [mexicana|PRODUCTO]"
+    },
+    {
+      "anotado": "Me dices el precio de [carnes|PRODUCTO]"
+    },
+    {
+      "anotado": "Hay [coca|PRODUCTO]"
+    },
+    {
+      "anotado": "Tienen [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "Cuanto cuestan [dos|CANTIDAD] [pepperonis|PRODUCTO]"
+    },
+    {
+      "anotado": "A como sale [una|CANTIDAD] [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero ver el menu"
+    },
+    {
+      "anotado": "Que pizzas manejan"
+    },
+    {
+      "anotado": "Que bebidas hay disponibles"
+    },
+    {
+      "anotado": "Hola buenas tardes"
+    },
+    {
+      "anotado": "Buenas me escuchan"
+    },
+    {
+      "anotado": "Quiero ordenar una pizza"
+    },
+    {
+      "anotado": "Quiero hacer mi pedido"
+    },
+    {
+      "anotado": "No gracias ya seria todo"
+    },
+    {
+      "anotado": "Si gracias"
+    },
+    {
+      "anotado": "Puedes repetir mi pedido"
+    },
+    {
+      "anotado": "Cuanto llevo hasta ahora"
+    },
+    {
+      "anotado": "Como esta el clima hoy"
+    },
+    {
+      "anotado": "Mi nombre es Carlos"
+    },
+    {
+      "anotado": "Ya podemos confirmar"
+    },
+    {
+      "anotado": "Hay alguna promocion"
+    },
+    {
+      "anotado": "Las bebidas estan frias"
+    },
+    {
+      "anotado": "Puedo pagar con tarjeta"
+    },
+    {
+      "anotado": "Que horarios manejan"
+    },
+    {
+      "anotado": "Esto es para recoger"
+    },
+    {
+      "anotado": "Dame el total por favor"
+    },
+    {
+      "anotado": "Tengo una duda del servicio"
+    },
+    {
+      "anotado": "Necesito una mesa para cuatro personas"
+    },
+    {
+      "anotado": "Quiero [seis|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "Ponme [siete|CANTIDAD] [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [ocho|CANTIDAD] [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Serian [9|CANTIDAD] [hawaianas|PRODUCTO]"
+    },
+    {
+      "anotado": "Necesito [10|CANTIDAD] [sodas|PRODUCTO]"
+    },
+    {
+      "anotado": "Pedire [un par|CANTIDAD] de [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "[Un par|CANTIDAD] de [cocas|PRODUCTO] para llevar"
+    },
+    {
+      "anotado": "Me das [tres|CANTIDAD] [carnes frias|PRODUCTO]"
+    },
+    {
+      "anotado": "Anotame [dos|CANTIDAD] [cocacola|PRODUCTO]"
+    },
+    {
+      "anotado": "[Una|CANTIDAD] pizza de [pepperoni|PRODUCTO] por fa"
+    },
+    {
+      "anotado": "Pizzas de [queso|PRODUCTO] y [hawaiana|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero agregar [una|CANTIDAD] [mexicana|PRODUCTO] tambien"
+    },
+    {
+      "anotado": "Traeme [dos|CANTIDAD] [sodas|PRODUCTO]"
+    },
+    {
+      "anotado": "De beber [una|CANTIDAD] [agua|PRODUCTO] por favor"
+    },
+    {
+      "anotado": "No tengo hambre hoy"
+    },
+    {
+      "anotado": "Quiero una reservacion para mañana"
+    },
+    {
+      "anotado": "Me ayudas con una reserva"
+    },
+    {
+      "anotado": "Necesito una mesa para dos personas"
+    },
+    {
+      "anotado": "Puedo hacer una reservacion para tres"
+    },
+    {
+      "anotado": "Cuanto cuesta el servicio a domicilio"
+    },
+    {
+      "anotado": "De cuanto es el tiempo de entrega"
+    },
+    {
+      "anotado": "Tienes atencion los domingos"
+    },
+    {
+      "anotado": "Estan abiertos ahorita"
+    },
+    {
+      "anotado": "Me interesa preguntar el horario"
+    },
+    {
+      "anotado": "Me das informacion de las promociones"
+    },
+    {
+      "anotado": "Que ofertas tienen este dia"
+    },
+    {
+      "anotado": "Tengo una pregunta sobre la atencion"
+    },
+    {
+      "anotado": "Con quien hablo para reclamar"
+    },
+    {
+      "anotado": "Quisiera hablar con el encargado"
+    },
+    {
+      "anotado": "Quiero una mesa cerca de la puerta"
+    },
+    {
+      "anotado": "Necesito una bolsa mas grande"
+    },
+    {
+      "anotado": "Me puedes dar una servilleta"
+    },
+    {
+      "anotado": "Quiero dos platos desechables"
+    },
+    {
+      "anotado": "Serian tres cajas vacias"
+    },
+    {
+      "anotado": "Tienen cubiertos o tenedores"
+    },
+    {
+      "anotado": "Me regalas una servilleta"
+    },
+    {
+      "anotado": "Puedo pasar por la tienda mañana"
+    },
+    {
+      "anotado": "Quisiera consultar mi pedido anterior"
+    },
+    {
+      "anotado": "Tienen alguna oferta para estudiantes"
+    },
+    {
+      "anotado": "Quiero una factura"
+    },
+    {
+      "anotado": "Necesito una llamada de confirmacion"
+    },
+    {
+      "anotado": "Me das el numero de telefono"
+    },
+    {
+      "anotado": "Cuanto tardan en preparar el pedido"
+    },
+    {
+      "anotado": "Hay servicio de entrega en la colonia"
+    },
+    {
+      "anotado": "Dame tres minutos por favor"
+    },
+    {
+      "anotado": "Quiero pagar con efectivo"
+    },
+    {
+      "anotado": "Me gustaria saber donde quedan"
+    },
+    {
+      "anotado": "Estamos en una pizzeria"
+    },
+    {
+      "anotado": "Que diferencia hay entre las pizzas"
+    },
+    {
+      "anotado": "Tienes opciones vegetarianas"
+    },
+    {
+      "anotado": "Quiero [una|CANTIDAD] [margarita|PRODUCTO] y [un|CANTIDAD] [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "De [pepperoni|PRODUCTO], [dos|CANTIDAD] por favor"
+    },
+    {
+      "anotado": "De [queso|PRODUCTO] dame [tres|CANTIDAD]"
+    },
+    {
+      "anotado": "[cocas|PRODUCTO] quiero [cuatro|CANTIDAD]"
+    },
+    {
+      "anotado": "De las [hawaianas|PRODUCTO] échame [2|CANTIDAD]"
+    },
+    {
+      "anotado": "Para tomar [agua|PRODUCTO], [una|CANTIDAD] porfa"
+    },
+    {
+      "anotado": "[pepperoni|PRODUCTO] [dos|CANTIDAD] y [mexicana|PRODUCTO] [tres|CANTIDAD]"
+    },
+    {
+      "anotado": "De [carnes|PRODUCTO] [dos|CANTIDAD] y de [queso|PRODUCTO] [una|CANTIDAD]"
+    },
+    {
+      "anotado": "De [queso|PRODUCTO] [tres|CANTIDAD] y [dos|CANTIDAD] de [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Quería [dos|CANTIDAD] [pepperonis|PRODUCTO], perdón [tres|CANTIDAD]"
+    },
+    {
+      "anotado": "[Una|CANTIDAD] de [hawaiana|PRODUCTO] y [dos|CANTIDAD] más"
+    },
+    {
+      "anotado": "Serían [dos|CANTIDAD] de [queso|PRODUCTO] y de tomar [agua|PRODUCTO]"
+    },
+    {
+      "anotado": "¿Cuánto me salen [tres|CANTIDAD] de [carnes|PRODUCTO]?"
+    },
+    {
+      "anotado": "¿Qué precio tienen [dos|CANTIDAD] de [hawaiana|PRODUCTO]?"
+    },
+    {
+      "anotado": "De la [mexicana|PRODUCTO] me anota [cinco|CANTIDAD]"
+    },
+    {
+      "anotado": "Quería [0|CANTIDAD] [cocas|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [veintiuna|CANTIDAD] pizzas de [pepperoni|PRODUCTO]"
+    },
+    {
+      "anotado": "Apúnteme [veinticinco|CANTIDAD] [aguas|PRODUCTO]"
+    },
+    {
+      "anotado": "¿Venden [champiñones|PRODUCTO]?"
+    },
+    {
+      "anotado": "Una de [pastor|PRODUCTO] y otra de [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "[tres|CANTIDAD] de [atún|PRODUCTO]"
+    },
+    {
+      "anotado": "Vamos a querer [una|CANTIDAD] [Sprite|PRODUCTO]"
+    },
+    {
+      "anotado": "Me da [dos|CANTIDAD] [esprite|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [una|CANTIDAD] [Squirt|PRODUCTO]"
+    },
+    {
+      "anotado": "De [escuirt|PRODUCTO] quiero [dos|CANTIDAD]"
+    },
+    {
+      "anotado": "¿Hay [Manzanita|PRODUCTO]?"
+    },
+    {
+      "anotado": "Pon [tres|CANTIDAD] [manzanitas|PRODUCTO]"
+    },
+    {
+      "anotado": "Necesito [dos|CANTIDAD] [Mirindas|PRODUCTO]"
+    },
+    {
+      "anotado": "Apúntame [una|CANTIDAD] [Mirinda de fresa|PRODUCTO]"
+    },
+    {
+      "anotado": "Prefiero [una|CANTIDAD] [Mirinda de naranja|PRODUCTO]"
+    },
+    {
+      "anotado": "[Mirinda fresa|PRODUCTO] por favor"
+    },
+    {
+      "anotado": "Sí [Mirinda naranja|PRODUCTO]"
+    },
+    {
+      "anotado": "Quiero [una|CANTIDAD] [Coca-Cola|PRODUCTO]"
+    },
+    {
+      "anotado": "¿En cuánto sale la [Coca Cola|PRODUCTO]?"
+    },
+    {
+      "anotado": "De las [sodas|PRODUCTO], [tres|CANTIDAD]"
+    },
+    {
+      "anotado": "Me gustaría llevar [dos|CANTIDAD] [refrescos|PRODUCTO]"
+    },
+    {
+      "anotado": "Si compro [dos|CANTIDAD] de [pepperoni|PRODUCTO] cuánto pago"
+    },
+    {
+      "anotado": "La [hawaiana|PRODUCTO] con [una|CANTIDAD] [coca|PRODUCTO] cuánto cuesta"
+    },
+    {
+      "anotado": "No confirmo todavía"
+    },
+    {
+      "anotado": "Me permite cambiar mi pedido"
+    },
+    {
+      "anotado": "Estamos esperando tres minutos"
+    },
+    {
+      "anotado": "De [queso|PRODUCTO], póngame [tres|CANTIDAD] para mis hijos"
+    },
+    {
+      "anotado": "De [carnes|PRODUCTO], deme [dos|CANTIDAD] para compartir"
+    },
+    {
+      "anotado": "De [pepperoni|PRODUCTO], hágame [cuatro|CANTIDAD] para la comida"
+    },
+    {
+      "anotado": "De [mexicana|PRODUCTO], apúnteme [cinco|CANTIDAD] para la reunión"
+    },
+    {
+      "anotado": "De [hawaiana|PRODUCTO] al final van [tres|CANTIDAD]"
+    },
+    {
+      "anotado": "Póngame [diez|CANTIDAD] de [queso|PRODUCTO]"
+    },
+    {
+      "anotado": "[Diez|CANTIDAD] pizzas [hawaianas|PRODUCTO] para llevar"
+    },
+    {
+      "anotado": "Necesito [un par|CANTIDAD] de [botellas|PRODUCTO] para beber"
+    },
+    {
+      "anotado": "Agrega [un par|CANTIDAD] de [aguas|PRODUCTO] al pedido"
+    },
+    {
+      "anotado": "Me trae [un par|CANTIDAD] de [pepperonis|PRODUCTO] por favor"
+    },
+    {
+      "anotado": "Quiero [dos|CANTIDAD] [botellas|PRODUCTO] de agua"
+    },
+    {
+      "anotado": "Anótame [una|CANTIDAD] [Mirinda de naranja|PRODUCTO] para llevar"
+    },
+    {
+      "anotado": "Quiero [dos|CANTIDAD] de [Mirinda de fresa|PRODUCTO] frías"
+    },
+    {
+      "anotado": "Me regalas [una|CANTIDAD] [Sprite|PRODUCTO] para la comida"
+    },
+    {
+      "anotado": "Necesito [una|CANTIDAD] [Squirt|PRODUCTO] para acompañar"
+    },
+    {
+      "anotado": "Me interesa reservar una mesa para cinco"
+    },
+    {
+      "anotado": "Voy a reservar para dos mañana"
+    },
+    {
+      "anotado": "Necesito una mesa para diez personas"
+    },
+    {
+      "anotado": "Una reserva para seis por favor"
+    },
+    {
+      "anotado": "¿Tienen reservaciones para tres personas?"
+    },
+    {
+      "anotado": "¿Hay una mesa para cuatro?"
+    },
+    {
+      "anotado": "Mi llamada se cortó dos veces"
+    },
+    {
+      "anotado": "Llevo tres minutos sin escucharte"
+    },
+    {
+      "anotado": "¿Puedo pagar en dos partes?"
+    },
+    {
+      "anotado": "Qué dice la carta de la pizzería"
+    },
+    {
+      "anotado": "Me puedes leer el menú por teléfono"
+    },
+    {
+      "anotado": "Cuáles son las opciones del menú"
+    },
+    {
+      "anotado": "Quiero escuchar la carta por favor"
+    },
+    {
+      "anotado": "Me podrías contar qué ofrecen para comer y beber"
+    },
+    {
+      "anotado": "La carta completa por favor"
+    }
+  ],
+  "prueba_entidades": [
+    {
+      "anotado": "Me podrías dar [dos|CANTIDAD] de [pepperoni|PRODUCTO] y [una|CANTIDAD] [coca|PRODUCTO]?",
+      "esperado": [
+        {
+          "producto": "pepperoni",
+          "cantidad": 2
+        },
+        {
+          "producto": "Coca-Cola",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "Hoy llevo [tres|CANTIDAD] pizzas de [hawaiana|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "hawaiana",
+          "cantidad": 3
+        }
+      ]
+    },
+    {
+      "anotado": "Ponme [una|CANTIDAD] [mexicana|PRODUCTO] y [dos|CANTIDAD] [refrescos|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "mexicana",
+          "cantidad": 1
+        },
+        {
+          "producto": "refresco",
+          "cantidad": 2,
+          "resolucion": "aclarar_marca"
+        }
+      ]
+    },
+    {
+      "anotado": "Y también [dos|CANTIDAD] [aguas|PRODUCTO] por favor",
+      "esperado": [
+        {
+          "producto": "agua",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "Quiero [una|CANTIDAD] de [queso|PRODUCTO] nada más",
+      "esperado": [
+        {
+          "producto": "queso",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "Mejor quita [una|CANTIDAD] [soda|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "refresco",
+          "cantidad": 1,
+          "resolucion": "aclarar_marca"
+        }
+      ]
+    },
+    {
+      "anotado": "¿A cómo está la [pepperoni|PRODUCTO]?",
+      "esperado": [
+        {
+          "producto": "pepperoni",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "Por favor [una|CANTIDAD] de [carnes frias|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "carnes",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "¿Tienes [pepsi|PRODUCTO]?",
+      "esperado": [
+        {
+          "producto": "pepsi",
+          "cantidad": 1,
+          "resolucion": "fuera_de_menu"
+        }
+      ]
+    },
+    {
+      "anotado": "Voy a pedir [cuatro|CANTIDAD] [hawaianas|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "hawaiana",
+          "cantidad": 4
+        }
+      ]
+    },
+    {
+      "anotado": "[Una|CANTIDAD] [pepperoni|PRODUCTO], [una|CANTIDAD] [hawaiana|PRODUCTO] y [un|CANTIDAD] [refresco|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "pepperoni",
+          "cantidad": 1
+        },
+        {
+          "producto": "hawaiana",
+          "cantidad": 1
+        },
+        {
+          "producto": "refresco",
+          "cantidad": 1,
+          "resolucion": "aclarar_marca"
+        }
+      ]
+    },
+    {
+      "anotado": "[Una|CANTIDAD] [coca|PRODUCTO] y [dos|CANTIDAD] [aguas|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "Coca-Cola",
+          "cantidad": 1
+        },
+        {
+          "producto": "agua",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "¿Cuál es el costo de [dos|CANTIDAD] [mexicanas|PRODUCTO]?",
+      "esperado": [
+        {
+          "producto": "mexicana",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "No pongas [pepperoni|PRODUCTO] todavía",
+      "esperado": [
+        {
+          "producto": "pepperoni",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "En lugar de la [queso|PRODUCTO] mejor la [mexicana|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "queso",
+          "cantidad": 1
+        },
+        {
+          "producto": "mexicana",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "Yo pido [un par|CANTIDAD] de [aguas|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "agua",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "[Dos|CANTIDAD] de [carnes|PRODUCTO] y [tres|CANTIDAD] [sodas|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "carnes",
+          "cantidad": 2
+        },
+        {
+          "producto": "refresco",
+          "cantidad": 3,
+          "resolucion": "aclarar_marca"
+        }
+      ]
+    },
+    {
+      "anotado": "Quiero [1|CANTIDAD] [hawaiana|PRODUCTO] y [1|CANTIDAD] [cocacola|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "hawaiana",
+          "cantidad": 1
+        },
+        {
+          "producto": "Coca-Cola",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "Buenas noches, ¿están atendiendo?",
+      "esperado": []
+    },
+    {
+      "anotado": "Quisiera consultar el horario de atención",
+      "esperado": []
+    },
+    {
+      "anotado": "Ya sería todo, gracias",
+      "esperado": []
+    },
+    {
+      "anotado": "El total de la cuenta",
+      "esperado": []
+    },
+    {
+      "anotado": "¿Cuál es la promoción del día?",
+      "esperado": []
+    },
+    {
+      "anotado": "Necesito una reserva para tres",
+      "esperado": []
+    },
+    {
+      "anotado": "Me das [5|CANTIDAD] [pepsi|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "pepsi",
+          "cantidad": 5,
+          "resolucion": "fuera_de_menu"
+        }
+      ]
+    },
+    {
+      "anotado": "Agrega otra [peperoni|PRODUCTO] a mi pedido",
+      "esperado": [
+        {
+          "producto": "pepperoni",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "¿Puedes retirar [dos|CANTIDAD] [cocas|PRODUCTO]?",
+      "esperado": [
+        {
+          "producto": "Coca-Cola",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "Me llevas [una|CANTIDAD] [margarita|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "queso",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "[3|CANTIDAD] [refrescos|PRODUCTO] y [2|CANTIDAD] [pepperoni|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "refresco",
+          "cantidad": 3,
+          "resolucion": "aclarar_marca"
+        },
+        {
+          "producto": "pepperoni",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "Yo nada más quiero [agua|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "agua",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "De [hawaiana|PRODUCTO], póngame [cuatro|CANTIDAD] para la familia",
+      "esperado": [
+        {
+          "producto": "hawaiana",
+          "cantidad": 4
+        }
+      ]
+    },
+    {
+      "anotado": "De [carnes|PRODUCTO] deme [dos|CANTIDAD] y de [mexicana|PRODUCTO] [tres|CANTIDAD]",
+      "esperado": [
+        {
+          "producto": "carnes",
+          "cantidad": 2
+        },
+        {
+          "producto": "mexicana",
+          "cantidad": 3
+        }
+      ]
+    },
+    {
+      "anotado": "¿Hay [Squirt|PRODUCTO] para acompañar?",
+      "esperado": [
+        {
+          "producto": "Squirt",
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "anotado": "Aparte anote [dos|CANTIDAD] [Sprite|PRODUCTO]",
+      "esperado": [
+        {
+          "producto": "Sprite",
+          "cantidad": 2
+        }
+      ]
+    },
+    {
+      "anotado": "¿Venden [dos|CANTIDAD] de [pastor|PRODUCTO]?",
+      "esperado": [
+        {
+          "producto": "pastor",
+          "cantidad": 2,
+          "resolucion": "fuera_de_menu"
+        }
+      ]
+    },
+    {
+      "anotado": "Anote [dos|CANTIDAD] [Mirinda de fresa|PRODUCTO] para llevar",
+      "esperado": [
+        {
+          "producto": "Mirinda de fresa",
+          "cantidad": 2
+        }
+      ]
+    }
+  ],
+  "contextos": [
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "sí",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si por favor",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "claro",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "claro que si",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "desde luego",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "por supuesto",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "afirmativo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "dale",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "simon",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "sale",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "sí quiero otra cosa",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "sí te voy a pedir otra",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si una mas",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si dame otra",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si voy a pedir mas",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si quiero agregar",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "esperame si",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si me falta algo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "si quiero otra",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "si",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "sí",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "claro",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "si por favor",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "dame un momento",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "quiero pedir",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "sí deseo ordenar",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "si ya te digo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "claro quiero una pizza",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "adelante",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no muchas gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no ya seria todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya seria todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "eso es todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "seria todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya es todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "nada mas",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "con eso",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "con eso esta bien",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya terminamos",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "eso seria todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no quiero mas",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no necesito nada mas",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "por el momento es todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, ya no necesito nada",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "listo gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya terminé",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no gracias ya esta",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "no",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "no gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "ya no deseo pedir",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "no quiero ordenar",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "hasta luego",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "adios",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "bye",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "seria todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "muchas gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "sí",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si confirmo",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si lo confirmo",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si esta correcto",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si todo correcto",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "correcto",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "confirmo",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "confirmar",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "adelante",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "asi es",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "exacto",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "es correcto",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "esta bien",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "perfecto si",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "por supuesto",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "afirmativo",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "dale",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si autorizo el pedido",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si asi quedo",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si quedo bien",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si ese es mi pedido",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "claro que si",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "sale si",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no gracias",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no confirmo",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "espera",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "esperame",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "todavia no",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "me equivoque",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "quiero cambiar algo",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "quiero agregar otra",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "quiero quitar una",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no esta bien",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "necesito corregir",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no es correcto",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "hay un error",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "me falta una pizza",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "quiero modificarlo",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "aun no",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no asi no",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "mejor quiero revisar",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "mejor cambiale",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "todavia falta un refresco",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "gracias",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "hasta luego",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "muchas gracias",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "gracias adios",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "ok",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "bueno",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "me escuchas",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "hola",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "cuanto tarda",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "a que hora abren",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "cuanto cuesta",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "esa es la pregunta",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no se",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "tal vez",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "luego te digo",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "perfecto gracias hasta luego",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "cancela mi pedido",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "cancelar todo",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "anula la orden",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "borra todo",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "ya no quiero nada",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "cancelar pedido",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "carlos",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "juan",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "ana",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "maria",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "me llamo carlos",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "soy juan",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "a nombre de ana",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "ponlo a nombre de lucia",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "me llamo pedro",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "es para jose",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "mi nombre es sofia",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "a nombre de miguel",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "para roberto",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "me llamo irene",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "fernando lopez",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "luis",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "me llamo david",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "quiero cambiar algo",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "me falta otra pizza",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "quiero agregar otra",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "espera quiero modificar el pedido",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "me equivoque",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "quiero revisar el total",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "mejor quitame la coca",
+      "accion": "modificar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "cancela todo",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "no quiero nada",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "cancela el pedido",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "anula la orden",
+      "accion": "cancelar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "¿Si confirmo hacen entregas?",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "¿Qué pasa si confirmo?",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "No dije sí confirmo",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "Espere antes de que diga sí confirmo",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "Sí confirmo pero falta algo",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "No lo guardes todavía",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "No confirmo hasta corregir el pedido",
+      "accion": "modificar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "Se cortó, ¿me repites?",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "No escuché lo anterior",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "Dilo otra vez por favor",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "No pude oír la pregunta",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "Hay problemas con la señal",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "es todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "hasta ahí nada más",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "solo eso gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya con eso",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "con eso quedamos",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "con esto termino el pedido",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "nada más por hoy",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "esto es lo único que voy a pedir",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "eso es lo único que voy a querer",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "eso es lo único que necesito",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "es lo único que me llevo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya no necesito nada más",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "ya no quiero nada más",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no deseo nada más",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no quiero agregar nada más",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no me hace falta nada más",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "eso no es todo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "todavía no es todo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "eso no sería todo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no es todo todavía",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, eso no es todo el pedido",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "aún no termino",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "todavía no acabo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "aún no, me falta algo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "falta una cosa más",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "también quiero otra cosa",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "es todo por ahora pero falta algo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "hay algo más que quiero pedir",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, aún falta una bebida",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "espérame, todavía me falta pedir",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "todavía voy a pedir más",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "quiero agregar algo más",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "es todo por mi parte",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "es todo gracias",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "es todo por ahora",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "solo eso me voy a llevar",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no dije que era todo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no he dicho que ya termine",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no dije que se acabó el pedido",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, es todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, es todo por ahora",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, eso sería todo",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no, es todo por mi parte",
+      "accion": "cerrar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no es todo",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no es todo lo que voy a pedir",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no es todo lo que falta",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "AGREGAR_MAS",
+      "frase": "no es todo, falta otra cosa",
+      "accion": "continuar"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "Se cortó, ¿me repites?",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "No escuché lo anterior",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "Dilo otra vez por favor",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "No pude oír la pregunta",
+      "accion": "repetir"
+    },
+    {
+      "estado": "TOMANDO_ORDEN",
+      "pregunta": "ELEGIR_PRODUCTO",
+      "frase": "Hay problemas con la señal",
+      "accion": "repetir"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "Se cortó, ¿me repites?",
+      "accion": "repetir"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "No escuché lo anterior",
+      "accion": "repetir"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "Dilo otra vez por favor",
+      "accion": "repetir"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "No pude oír la pregunta",
+      "accion": "repetir"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "Hay problemas con la señal",
+      "accion": "repetir"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "confirmo mi pedido",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "confirmo el pedido",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "confirmo la orden",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "sí confirmo por favor",
+      "accion": "confirmar_guardar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no, todavía no confirmo",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no confirmo, falta una pizza",
+      "accion": "modificar"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "no dije que confirmaba",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "sí, confío",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "sí confío en ti",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "te confirmo en un rato",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "si confirmo cuánto falta",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "sí confirmo si la tienen lista",
+      "accion": "otro"
+    },
+    {
+      "estado": "CONFIRMANDO",
+      "pregunta": "CONFIRMAR",
+      "frase": "quiero pensarlo antes de confirmar",
+      "accion": "otro"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "Se cortó, ¿me repites?",
+      "accion": "repetir"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "No escuché lo anterior",
+      "accion": "repetir"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "Dilo otra vez por favor",
+      "accion": "repetir"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "No pude oír la pregunta",
+      "accion": "repetir"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "Hay problemas con la señal",
+      "accion": "repetir"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "a nombre de Elena Robles",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "a nombre Mariana",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "nombre de Esteban",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "el nombre es Patricia",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "mi nombre Horacio",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "Marisol de la Cruz",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "José Luis de la Torre",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "Me llamo Daniela Ríos",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "Ana Isabel Pérez García",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "A nombre de Margarita Rivera",
+      "accion": "nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "a nombre de",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "nombre de",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "gracias por atenderme",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "muchísimas gracias",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "tiene prisa",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "pasa en un rato",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "mejor otro día",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "puedo pagar después",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "es para llevar",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "un momento por favor",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "te digo luego",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "qué tal",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "no puedo darte mi nombre",
+      "accion": "no_nombre"
+    },
+    {
+      "estado": "PIDIENDO_NOMBRE",
+      "pregunta": "NOMBRE",
+      "frase": "vengo más tarde",
+      "accion": "no_nombre"
+    }
+  ],
+  "operaciones_compuestas": [
+    {
+      "frase": "ponme una pepperoni sin coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "quiero una de pepperoni pero no una coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "dame una pepperoni y no me pongas la coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "quitame una coca y agrega dos de pepperoni",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "quita coca y pon pepperoni",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "quiero cambiar la pepperoni por coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "cambiame la pepperoni por una coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "sustituye la pepperoni por coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "no quiero una coca y dame una pepperoni",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "quiero una pepperoni sin la coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "quita una de pepperoni pero suma una coca",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "agrega una coca y quita una pepperoni",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "ponme una pepperoni y una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "quiero dos de pepperoni y una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "agrega una pepperoni y dos cocas",
+      "tipo": "simple"
+    },
+    {
+      "frase": "quita una de pepperoni y una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "ya no quiero ni pepperoni ni coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "tienen pepperoni y coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "cuanto cuestan pepperoni y coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "quiero una pepperoni con una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "anotame una de pepperoni y una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "elimina la de pepperoni y la coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "dame una pepperoni junto con una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "una de pepperoni mas una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "me aparta dos hawaianas y una coca por favor",
+      "tipo": "simple"
+    },
+    {
+      "frase": "una mexicana más dos de queso para llevar",
+      "tipo": "simple"
+    },
+    {
+      "frase": "écheme una de carnes también un agua",
+      "tipo": "simple"
+    },
+    {
+      "frase": "para mí van a ser dos pizzas y una Sprite",
+      "tipo": "simple"
+    },
+    {
+      "frase": "puede quitar ambas la hawaiana y la de queso",
+      "tipo": "simple"
+    },
+    {
+      "frase": "mejor retire las dos bebidas coca y agua",
+      "tipo": "simple"
+    },
+    {
+      "frase": "dígame cuánto cuestan juntas la mexicana y la coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "me alcanza para una de carnes y un refresco",
+      "tipo": "simple"
+    },
+    {
+      "frase": "de queso deme dos y de pepperoni tres",
+      "tipo": "simple"
+    },
+    {
+      "frase": "si tiene hawaiana y mexicana cuánto valen",
+      "tipo": "simple"
+    },
+    {
+      "frase": "me anota una de pepperoni acompañada de una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "también voy a llevar agua junto con mi pizza de queso",
+      "tipo": "simple"
+    },
+    {
+      "frase": "cuánto sería por dos de queso con una Sprite",
+      "tipo": "simple"
+    },
+    {
+      "frase": "quite las dos la de carnes y la mexicana",
+      "tipo": "simple"
+    },
+    {
+      "frase": "me gustaría encargar una coca además de una hawaiana",
+      "tipo": "simple"
+    },
+    {
+      "frase": "déjeme llevar una pizza de carnes y otra de pepperoni",
+      "tipo": "simple"
+    },
+    {
+      "frase": "sí voy a querer tanto la mexicana como la hawaiana",
+      "tipo": "simple"
+    },
+    {
+      "frase": "ya no me ponga las cocas ni el agua",
+      "tipo": "simple"
+    },
+    {
+      "frase": "deme de tomar coca y con eso una de queso",
+      "tipo": "simple"
+    },
+    {
+      "frase": "la hawaiana y la coca cuánto cuestan",
+      "tipo": "simple"
+    },
+    {
+      "frase": "déme una pizza de carnes y de beber Squirt",
+      "tipo": "simple"
+    },
+    {
+      "frase": "permítame pedir queso y pepperoni",
+      "tipo": "simple"
+    },
+    {
+      "frase": "deme dos pepperoni y de tomar una coca",
+      "tipo": "simple"
+    },
+    {
+      "frase": "me sirve las aguas con la de queso",
+      "tipo": "simple"
+    },
+    {
+      "frase": "le encargo una de carnes aparte una soda",
+      "tipo": "simple"
+    },
+    {
+      "frase": "retira la Sprite y mejor échame un agua",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "en lugar de la hawaiana ponme una mexicana",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "déjame la coca pero saca el agua",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "iba a pedir queso pero mejor cambia esa por carnes",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "no me pongas la mexicana en su lugar quiero pepperoni",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "la soda ya no mejor anota dos aguas",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "saca una de carnes y súmame una hawaiana",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "la que pedí de queso cámbiala por pepperoni",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "me descontaría la coca y apuntaría una Sprite",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "me arrepentí de la mexicana reemplázala con la de queso",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "anota el agua pero la coca déjala fuera",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "que siempre no la de carnes déme una mexicana en vez",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "por la de pepperoni prefiero la hawaiana cambia esas dos",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "te devuelvo la coca y me agregas un agua",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "borra la de queso aprovecha y pon una hawaiana",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "échame una hawaiana excepto la coca que te pedí",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "sustitúyeme una de carnes con la de queso",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "el agua déjala fuera pero la soda sí anótala",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "pon sólo pepperoni y descuenta la mexicana",
+      "tipo": "mixta"
+    },
+    {
+      "frase": "mejor una de queso en vez de la de carnes",
+      "tipo": "mixta"
+    }
+  ],
+  "vocabulario_voz": {
+    "AGREGAR_MAS": [
+      "es todo",
+      "eso es todo",
+      "ya es todo",
+      "nada más",
+      "no es todo",
+      "todavía no",
+      "quiero agregar"
+    ],
+    "CONFIRMAR": [
+      "sí confirmo",
+      "confirmo mi pedido",
+      "confirmo el pedido",
+      "confirmo la orden",
+      "no confirmo",
+      "no dije sí confirmo",
+      "quiero cambiar"
+    ]
+  },
+  "prueba_dialogo": [
+    {
+      "id": "01",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Para empezar ponme dos pepperonis y una Coca Cola",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "02",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Quisiera diez de queso para la reunión",
+      "esperado": {
+        "carrito": {
+          "queso": 10
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "03",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "¿A cuánto me salen dos mexicanas?",
+      "esperado": {
+        "carrito": {},
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "340 pesos"
+      }
+    },
+    {
+      "id": "04",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Una Sprite para acompañar la comida",
+      "esperado": {
+        "carrito": {
+          "Sprite": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "05",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Me pones una Mirinda para tomar",
+      "esperado": {
+        "carrito": {},
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "cuál prefieres"
+      }
+    },
+    {
+      "id": "06",
+      "voz": "A",
+      "preparacion": [
+        "Una Mirinda"
+      ],
+      "frase": "La de naranja, por favor",
+      "esperado": {
+        "carrito": {
+          "Mirinda de naranja": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      },
+      "aclaracion": true
+    },
+    {
+      "id": "07",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Quiero un par de botellas para tomar",
+      "esperado": {
+        "carrito": {
+          "agua": 2
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "08",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Dos de carnes y a eso súmale un agua",
+      "esperado": {
+        "carrito": {
+          "carnes": 2,
+          "agua": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "09",
+      "voz": "A",
+      "preparacion": [],
+      "frase": "Sólo una de pepperoni y nada más",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "10",
+      "voz": "A",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "¿Cuánto va hasta este momento?",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "340 pesos"
+      }
+    },
+    {
+      "id": "11",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana"
+      ],
+      "frase": "Quítame pepperoni",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "respuesta_contiene": "cantidad",
+        "pregunta": "CANTIDAD"
+      }
+    },
+    {
+      "id": "12",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana",
+        "Quítame pepperoni"
+      ],
+      "frase": "Una unidad por favor",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 1,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "pregunta": "CONFIRMAR"
+      },
+      "aclaracion": true
+    },
+    {
+      "id": "13",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana",
+        "Quítame pepperoni"
+      ],
+      "frase": "Cancela ese cambio por favor",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "pregunta": "CONFIRMAR"
+      },
+      "aclaracion": true
+    },
+    {
+      "id": "14",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "Mejor déjalo en tres de pepperoni",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "total en 3"
+      }
+    },
+    {
+      "id": "15",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "No me retires la Coca Cola todavía",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "16",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "Te pido menos dos hawaianas",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "positiva"
+      }
+    },
+    {
+      "id": "17",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "Retira una de pepperoni y agrega una mexicana",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "por separado"
+      }
+    },
+    {
+      "id": "18",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "Aparta una mesa para ocho con reservación",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "para recoger"
+      }
+    },
+    {
+      "id": "19",
+      "voz": "B",
+      "preparacion": [
+        "Una hawaiana"
+      ],
+      "frase": "Mi señal está fallando y no te escucho",
+      "esperado": {
+        "carrito": {
+          "hawaiana": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "algo más"
+      }
+    },
+    {
+      "id": "20",
+      "voz": "B",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo"
+      ],
+      "frase": "Dime otra vez la pregunta que hiciste",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "PIDIENDO_NOMBRE",
+        "guardados": 0,
+        "respuesta_contiene": "a nombre de quién"
+      }
+    },
+    {
+      "id": "21",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana"
+      ],
+      "frase": "¿Qué llevo anotado hasta ahorita?",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "respuesta_contiene": "340 pesos",
+        "pregunta": "CONFIRMAR"
+      }
+    },
+    {
+      "id": "22",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Agrega dos refrescos"
+      ],
+      "frase": "Cuánto va la cuenta hasta aquí",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0,
+        "respuesta_contiene": "¿cuál prefieres?"
+      }
+    },
+    {
+      "id": "23",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Agrega dos refrescos"
+      ],
+      "frase": "De la marca Squirt, por favor",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1,
+          "Squirt": 2
+        },
+        "estado": "TOMANDO_ORDEN",
+        "guardados": 0
+      },
+      "aclaracion": true
+    },
+    {
+      "id": "24",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca"
+      ],
+      "frase": "Eso sería todo lo que voy a llevar",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "PIDIENDO_NOMBRE",
+        "guardados": 0,
+        "respuesta_contiene": "a nombre de quién"
+      }
+    },
+    {
+      "id": "25",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo"
+      ],
+      "frase": "Puedes ponerlo a nombre de Sofía Elena",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "respuesta_contiene": "Sofía Elena"
+      }
+    },
+    {
+      "id": "26",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana"
+      ],
+      "frase": "¿Es para recoger aquí en la pizzería?",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "respuesta_contiene": "¿confirmas"
+      }
+    },
+    {
+      "id": "27",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana"
+      ],
+      "frase": "No dije que sí confirmo la orden",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "28",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana"
+      ],
+      "frase": "¿Sí confirmo la orden o le falta algo?",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0
+      }
+    },
+    {
+      "id": "29",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana"
+      ],
+      "frase": "Sí, confirmo, por favor",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "FINALIZADO",
+        "guardados": 1,
+        "respuesta_contiene": "folio"
+      }
+    },
+    {
+      "id": "30",
+      "voz": "C",
+      "preparacion": [
+        "Dos de pepperoni y una coca",
+        "Ya es todo",
+        "Ana",
+        "Quítame pepperoni"
+      ],
+      "frase": "Confirmo la orden",
+      "esperado": {
+        "carrito": {
+          "pepperoni": 2,
+          "Coca-Cola": 1
+        },
+        "estado": "CONFIRMANDO",
+        "guardados": 0,
+        "respuesta_contiene": "cantidad"
+      }
     }
   ]
 }

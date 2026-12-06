@@ -1,0 +1,17 @@
+{
+  "on_http_request": [
+    {
+      "expressions": [
+        "!(req.method == 'POST' && req.url.path == '/twiml') && !(req.method == 'GET' && req.url.path == '/stream')"
+      ],
+      "actions": [
+        {
+          "type": "deny",
+          "config": {
+            "status_code": 403
+          }
+        }
+      ]
+    }
+  ]
+}
